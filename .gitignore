@@ -1,0 +1,16 @@
+# Wszystkie katalogi target (root oraz podfoldery / workspace)
+target/
+**/target/
+
+# Pliki tymczasowe / backupy / edytory / Windows
+*.swp
+*.swo
+*~
+*.bak
+*.tmp
+Thumbs.db
+Desktop.ini
+
+# Jeśli nie chcesz trzymać lokalnych plików konfiguracyjnych / env
+.env
+.env.*

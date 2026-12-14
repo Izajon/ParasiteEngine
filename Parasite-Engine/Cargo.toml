@@ -1,0 +1,14 @@
+[package]
+name = "Parasite-Engine"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+engine_core = {path = "../Engine-Core"}
+engine_macros = {path = "../Engine-Macros"}
+wgpu = "30.0.2"
+winit = "0.30.13"
+glam = { version = "0.34.3", features = ["bytemuck"] }
+bytemuck = { version = "1.22", features = ["derive"] }
+image = "0.25"
+pollster = "0.4"

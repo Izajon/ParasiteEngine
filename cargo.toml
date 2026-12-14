@@ -1,0 +1,7 @@
+[workspace]
+members = [
+	"Parasite-Engine",
+	"Engine-Macros",
+	"Engine-Core"
+]
+resolver = "3"
