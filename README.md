@@ -3,7 +3,8 @@ ParasiteEngine is a half-open-source Rust game engine, designed to be an alterna
 
 ## Roadmap
 - [x] working ECS
-- [ ] command queue
+- [x] command queue
+- [ ] custom licence
 - [ ] working asset manager
 - [ ] working renderer
 - [ ] phisics engine

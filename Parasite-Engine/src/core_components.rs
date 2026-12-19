@@ -5,6 +5,23 @@ use std::{cmp::Ordering, sync::atomic};
 
 use crate::core_traits::TriggerHandler;
 
+#[register_component(no_active)]
+pub struct HierarchyManager{
+	pub parent: Option<usize>, //this is Option becouse not every entity has parent. It's id of parent.
+	pub childs: Vec<usize>, //list of id's of childs of this entity 
+}
+impl Component for HierarchyManager{
+	fn set_activation(&mut self, activate: bool) {
+		panic!("trying to change activation state of no_active component");
+	}
+	fn is_active(&self) -> bool {
+		true
+	}
+	fn on_start(&self, entity: &engine_core::component_system::Entity, world: &engine_core::component_system::World) {}
+	fn on_update(&self, entity: &engine_core::component_system::Entity, world: &engine_core::component_system::World) {}
+}
+
+
 //Every entity needs to have that. I will block attempts of deleting it in World structure code
 #[register_component(no_active)]
 pub struct Transform2D{
